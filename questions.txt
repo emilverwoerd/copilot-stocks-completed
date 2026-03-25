@@ -1,0 +1,5 @@
+create a front-end application plan based on the #readme
+
+write a detailed plan to create a front-end application for #file:Readme.md and no testing should be done but you need to use a cool styling like tailwind and place the plan in a separate file like detailed_plan.md
+
+implement the following plan from top to bottom and just do what is in #file:detailed_plan.md to create a working application
