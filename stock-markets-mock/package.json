@@ -1,0 +1,10 @@
+{
+  "name": "stock-markets-mock",
+  "version": "1.0.0",
+  "description": "Mock Alpha Vantage API server for stock-markets-app development",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  }
+}

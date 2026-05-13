@@ -32,7 +32,7 @@ export class AlphaVantageClientError extends Error {
   }
 }
 
-const BASE_URL = 'https://www.alphavantage.co/query'
+const BASE_URL = (import.meta.env.VITE_ALPHA_VANTAGE_BASE_URL as string) || 'https://www.alphavantage.co/query'
 const SERIES_CACHE = new Map<string, SeriesData>()
 const SEARCH_CACHE = new Map<string, { atMs: number; results: StockSearchResult[] }>()
 const SEARCH_TTL_MS = 30_000
